@@ -1,0 +1,22 @@
+[
+  {
+    "id": "f0dd81bb-27a0-4ba3-a86c-c9b2eef506e1",
+    "lc_number": "LC-20260313-63976",
+    "applicant_id": "268d7ae8-bef2-4795-9f79-7f250169ef4e",
+    "applicant_name": "Test Importer",
+    "beneficiary_id": "7afd10a2-86ce-4d11-bcf3-046f3b1e6401",
+    "beneficiary_name": "Test Exporter",
+    "issuing_bank_id": "bd7cb184-efd1-4974-bc94-49cff9fa38c8",
+    "issuing_bank_name": "Bank ABC",
+    "advising_bank_id": null,
+    "amount": 50000.0,
+    "currency": "USD",
+    "expiry_date": "2026-06-13T00:00:00Z",
+    "description": "LC for Coffee Export",
+    "status": "draft",
+    "created_at": "2026-03-13T03:23:09.113778078Z",
+    "issued_at": null,
+    "documents_hash": null,
+    "shipping_doc_url": null
+  }
+]

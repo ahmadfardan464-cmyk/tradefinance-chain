@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ccdc718c-bc3a-4702-b861-fa42ee32e003",
+    "invoice_number": "INV-20260313-25073",
+    "issuer_id": "7afd10a2-86ce-4d11-bcf3-046f3b1e6401",
+    "issuer_name": "Test Exporter",
+    "payer_id": "268d7ae8-bef2-4795-9f79-7f250169ef4e",
+    "payer_name": "Test Importer",
+    "amount": 25000.0,
+    "currency": "USD",
+    "due_date": "2026-04-13T00:00:00Z",
+    "issue_date": "2026-03-13T03:23:16.141757024Z",
+    "status": "created",
+    "tokenized": false,
+    "token_id": null,
+    "funded_by": null,
+    "funded_at": null,
+    "paid_at": null,
+    "document_url": null,
+    "trade_description": "Coffee Export Invoice"
+  }
+]
